@@ -1,4 +1,4 @@
-;;; ack-ai.el --- Configuration for AI-related tools
+;;; ack-ai.el --- Configuration for AI-related tools  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Configuration for AI-related tools.

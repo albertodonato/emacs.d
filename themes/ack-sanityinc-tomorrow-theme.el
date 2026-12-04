@@ -1,4 +1,4 @@
-;;; ack-sanityinc-tomorrow-theme.el --- Customizations for sanityinc-tomorrow theme
+;;; ack-sanityinc-tomorrow-theme.el --- Customizations for sanityinc-tomorrow theme  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Customizations for the sanityinc-tomorrow theme.

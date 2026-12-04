@@ -1,4 +1,4 @@
-;;; ack-bindings.el -- Custom key bindings
+;;; ack-bindings.el -- Custom key bindings  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Additional key bindings.

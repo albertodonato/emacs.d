@@ -1,4 +1,4 @@
-;;; ack-backup.el --- Backup and autosave
+;;; ack-backup.el --- Backup and autosave  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Backup and austosave configuration.

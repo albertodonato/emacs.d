@@ -1,4 +1,4 @@
-;;; ack-setup.el --- Basic setup
+;;; ack-setup.el --- Basic setup  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Base configuration and helpers.

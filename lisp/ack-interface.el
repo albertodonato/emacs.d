@@ -1,4 +1,4 @@
-;;; ack-interface.el -- Interface configuration
+;;; ack-interface.el -- Interface configuration  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   General configuration for interface and intaractions.

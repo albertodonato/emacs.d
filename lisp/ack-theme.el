@@ -1,4 +1,4 @@
-;;; ack-theme.el --- Theming configuration
+;;; ack-theme.el --- Theming configuration  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Themes related settings settings.

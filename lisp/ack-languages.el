@@ -1,4 +1,4 @@
-;; ack-languages.el --- Modes for languages
+;;; ack-languages.el --- Modes for languages  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Load and configure modes for languages.

@@ -1,4 +1,4 @@
-;;; ack-irc.el --- IRC configuration.
+;;; ack-irc.el --- IRC configuration.  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   ERC configuration and additional IRC-related commands.

@@ -1,4 +1,4 @@
-;;; ack-interactive.el --- Interactive commands
+;;; ack-interactive.el --- Interactive commands  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Interactive commands.

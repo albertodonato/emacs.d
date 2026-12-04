@@ -1,4 +1,4 @@
-;; ack-devel.el --- Development related modes
+;;; ack-devel.el --- Development related modes  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   Modes related to development.

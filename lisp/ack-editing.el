@@ -1,4 +1,4 @@
-;;; ack-editing.el -- Editing settings
+;;; ack-editing.el -- Editing settings  -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 ;;;   General editing configuration.
